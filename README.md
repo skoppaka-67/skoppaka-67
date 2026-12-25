@@ -6,7 +6,7 @@
 
 I build AI products and the platforms they run on. I lead a growing portfolio of decision science work and stay close to the code, from the first prototype to cloud deployment.
 
-[Portfolio](https://sai-kiran-koppaka.middleriver33.chatgpt.site/) · [LinkedIn](https://www.linkedin.com/in/sai-kiran-koppaka-98aa41124/) · [Email](mailto:saikiran.koppaka@gmail.com)
+[Portfolio](https://the-koppaka.com) · [LinkedIn](https://www.linkedin.com/in/sai-kiran-koppaka-98aa41124/) · [Email](mailto:saikiran.koppaka@gmail.com)
 
 <br clear="right">
 
