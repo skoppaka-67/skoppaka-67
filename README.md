@@ -23,7 +23,7 @@ Exploring the data is the obvious step I often see people skip. If a process tak
 | Area | Hands-on work |
 | --- | --- |
 | Decision science | I use Python and SQL to explore patterns, check assumptions and decide what to measure after a change. |
-| AI agents | I connect retrieval and tool calls through RAG and MCP, then test how agents handle missing evidence, conflicting sources and approval boundaries. |
+| AI agents | I use RAG to ground answers in source material and MCP to connect agents to tools, then test how agents handle missing evidence, conflicting sources and approval boundaries. |
 | AI platforms | I build the orchestration that runs AutoML, checks outputs and packages forecasts for monthly releases. |
 | Applications | I build React interfaces and Python APIs. I also extend Power Apps, Power Automate and Copilot Studio with custom services and AI models. |
 | Cloud delivery | I write shell scripts and CI/CD pipelines with GitHub Actions and Jenkins, package applications with Docker and deploy them to Kubernetes. |
